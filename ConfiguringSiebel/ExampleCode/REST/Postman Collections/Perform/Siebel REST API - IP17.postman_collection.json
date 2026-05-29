@@ -1,0 +1,875 @@
+{
+	"info": {
+		"_postman_id": "f049bcd5-e1c3-1a0f-6fd0-c19d96d89cf8",
+		"name": "Siebel REST API - IP17",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"_postman_id": "dc8547c6-105f-4d69-8dea-3342b89c99d8",
+			"name": "Heartbeat",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/heartbeat",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"heartbeat"
+					]
+				},
+				"description": "Heartbeat - A test that REST is available and healthy."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "64c7dc78-763b-4a34-8997-59a1a0762908",
+			"name": "Get BC Data - All Records",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service%20Request/Service%20Request",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service%20Request",
+						"Service%20Request"
+					]
+				},
+				"description": "Request for Siebel Business Data. In this case a list of Service Requests is sought."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "ab8076ad-f753-4ee9-905e-d9d1a7697652",
+			"name": "Get BC Data - All Records - Pagination",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service%20Request/Service%20Request?PageSize=2&StartRowNum=0",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service%20Request",
+						"Service%20Request"
+					],
+					"query": [
+						{
+							"key": "PageSize",
+							"value": "2"
+						},
+						{
+							"key": "StartRowNum",
+							"value": "0"
+						}
+					]
+				},
+				"description": "This request shows how the PageSize and StartRowNum URL parameters can be used to retrieve a specific set of rows, thus catering to pagination implementations."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "b25698b1-7866-4199-967d-5cd3b50d13af",
+			"name": "Get BC Data - Specific Record",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service Request/Service Request/1-1NHP",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service Request",
+						"Service Request",
+						"1-1NHP"
+					]
+				},
+				"description": "This is a request for a specific Service Request, taken from the \"self\" link response from a list of SRs."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "0632c392-478d-4c1e-9d97-4e99af23f384",
+			"name": "Get BC Data - Specific Records - Specific Fields",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service Request/Service Request/1-1NHP?fields=Id,Status,Closed Date",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service Request",
+						"Service Request",
+						"1-1NHP"
+					],
+					"query": [
+						{
+							"key": "fields",
+							"value": "Id,Status,Closed Date"
+						}
+					]
+				},
+				"description": "This request demonstrates the \"fields\" URL parameter, which gives control over the quantity of data being delivered."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "f0e8c3b6-fea9-43ae-874b-8a855d33da37",
+			"name": "Get BC Data - Specific Records - Specific Fields and Specific Links",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service Request/Service Request/8SIA-7KJNH?fields=Id,Status,Closed Date&ChildLinks=Service Agreement Contact",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service Request",
+						"Service Request",
+						"8SIA-7KJNH"
+					],
+					"query": [
+						{
+							"key": "fields",
+							"value": "Id,Status,Closed Date"
+						},
+						{
+							"key": "ChildLinks",
+							"value": "Service Agreement Contact"
+						}
+					]
+				},
+				"description": "This request demonstrates the \"ChildLinks\" URL parameter (17.2+), which gives control over the quantity of data being delivered."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "c14471bd-7e99-4e7b-af9f-8179e2b67fd9",
+			"name": "Get BC Data - Search Spec",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service Request/Service Request?searchspec=([Status]~LIKE\"*open*\")&fields=Id,Status,Closed Date",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service Request",
+						"Service Request"
+					],
+					"query": [
+						{
+							"key": "searchspec",
+							"value": "([Status]~LIKE\"*open*\")"
+						},
+						{
+							"key": "fields",
+							"value": "Id,Status,Closed Date"
+						}
+					]
+				},
+				"description": "Demonstrating searchspec usage. Here, standard Siebel search spec rules apply. In this example, the fields parameter is also in use."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "02b17789-b50e-445e-8ffe-31fa7bc52452",
+			"name": "Find Account Id for an Account related to a Contact",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Contact/Contact/9SIA-BU54L/Account?SearchSpec=Name=\"Brand New Test\"&fields=Id&ChildLinks=none",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Contact",
+						"Contact",
+						"9SIA-BU54L",
+						"Account"
+					],
+					"query": [
+						{
+							"key": "SearchSpec",
+							"value": "Name=\"Brand New Test\""
+						},
+						{
+							"key": "fields",
+							"value": "Id"
+						},
+						{
+							"key": "ChildLinks",
+							"value": "none"
+						}
+					]
+				},
+				"description": "This request shows how you can retrieve the ROW ID for an account that was added via the REST API directly to a contact. At present, the request to update the contact and add an account does not return the ID of the newly created record"
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "55ac8bca-cac6-4263-ba20-3d754abdc0cc",
+			"name": "OPTIONS Request",
+			"request": {
+				"method": "OPTIONS",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Service Request/Service Request",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Service Request",
+						"Service Request"
+					]
+				},
+				"description": "This request demonstrates the OPTIONS HTTP verb. This is typically used as a pre-flight request by browsers to ensure that the server will permit integration with the REST API."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "71d27f94-3f36-43e4-b319-a6f592e78329",
+			"name": "Get Repository Content - Applets",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/workspace/main/Applet",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"workspace",
+						"main",
+						"Applet"
+					]
+				},
+				"description": "To work, this REST API requires workspaces to be enabled (done by default in IP17+). This particular request will show the world according to the \"main\" workspace. Alter the workspace name in respect of your current environment."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "989a66d3-38b2-4be7-a844-39faea7147fc",
+			"name": "Write Repository Content - Applet",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"Name\": \"!!A New Applet Via REST\",\n    \"ProjectName\": \"Contact\",\n    \"UpgradeBehavior\": \"Preserve\"\n}"
+				},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/workspace/dev_sadmin_aphrodite/Applet",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"workspace",
+						"dev_sadmin_aphrodite",
+						"Applet"
+					]
+				},
+				"description": "This request demonstrates use of the REST API's \"PUT\" verb. In this case, the call will create a new Applet record within the \"dev_sadmin_aphrodite\" workspace (which must exist in order for this to work). Adjust the name of the Applet and the name of the Workspace accordingly for your environment. You can review the results within Siebel Tools, or Siebel Web Tools by opening the approprate workspace and reviewing changes within the workspace."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "3683542e-201e-42a9-b96c-143d522ae34a",
+			"name": "Add Account To Contact",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\t\"Name\": \"Brand New Test\",\n\t\"Primary Organization\": \"Default Organization\",\n\t\"Location\": \"\"\n}"
+				},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Contact/Contact/9SIA-BU54L/Account",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Contact",
+						"Contact",
+						"9SIA-BU54L",
+						"Account"
+					]
+				},
+				"description": "This request updates the contact record and associates an account. If the account is not existing in the system, it will be created."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "9d8265c4-38d3-4168-bb7d-8c619806591f",
+			"name": "Invoke Service",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"body\": {\r\n        \"StartRowNum\": \"0\",\r\n        \"SiebelMessage\": {\r\n            \"MessageId\": \"\",\r\n            \"MessageType\": \"Integration Object\",\r\n            \"IntObjectName\": \"Employee Interface\",\r\n            \"IntObjectFormat\": \"Siebel Hierarchical\",\r\n            \"ListOfEmployee Interface\": {\r\n                \"Employee\": {\r\n                    \"Login Name\": \"SADMIN\"\r\n                }\r\n            }\r\n        }\r\n    }\r\n}"
+				},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/service/Siebel Employee/QueryByExample",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"service",
+						"Siebel Employee",
+						"QueryByExample"
+					]
+				},
+				"description": "This request demonstrates how to use the HTTP verb \"POST\", to request invocation of a business service, in this case, allowing an alternative mechanism of querying for Siebel Data. More generically, this could be initiating a workflow, or delivering data from an IOT device service. If the service has not been exposed correctly (Administration - Application > Business Service Access), a 404 will be returned."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "4ae4c7d2-21a9-4ab4-92c0-94c9b89b3b31",
+			"name": "Invoke Workflow",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\t\"body\": {\n\t\t\"ProcessName\": \"RESTWorkflowTest\",\n\t\t\"InputIO\" : {\n\t\t\t\"Property\": \"Value\"\n\t\t}\n\t}\n}"
+				},
+				"url": {
+					"raw": "http://demohost.us.oracle.com:9001/siebel/v1.0/service/Workflow Process Manager/RunProcess",
+					"protocol": "http",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"service",
+						"Workflow Process Manager",
+						"RunProcess"
+					]
+				},
+				"description": "Example workflow invocation. If you expose Workflow Process Manager via service access administration, a process can be invoked by posting the body as shown. Adjust the name of the workflow in the body per your requirements."
+			},
+			"response": []
+		},
+		{
+			"_postman_id": "68d65a61-9287-4dea-a72f-c4cb40f98c7f",
+			"name": "Create Contact BC Data",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "sadmin",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "welcome1",
+							"type": "string"
+						},
+						{
+							"key": "saveHelperData",
+							"type": "any"
+						},
+						{
+							"key": "showPassword",
+							"value": false,
+							"type": "boolean"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"First Name\": \"James\",\n    \"Last Name\": \"Watchford\",\n    \"Primary Organization\": \"Default Organization\",\n    \"Person UId\": \"Unique1\",\n    \"Personal Contact\": \"N\"\n}"
+				},
+				"url": {
+					"raw": "https://demohost.us.oracle.com:9001/siebel/v1.0/data/Contact/Contact",
+					"protocol": "https",
+					"host": [
+						"demohost",
+						"us",
+						"oracle",
+						"com"
+					],
+					"port": "9001",
+					"path": [
+						"siebel",
+						"v1.0",
+						"data",
+						"Contact",
+						"Contact"
+					]
+				},
+				"description": "This shows one way in which contact data can be added to Siebel via REST, which utilises the IOC user key to ensure uniqueness. Most likely, the PersonU UId would be the unique Id of the contact in the target system."
+			},
+			"response": []
+		}
+	]
+}

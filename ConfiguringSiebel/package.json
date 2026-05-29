@@ -1,0 +1,21 @@
+{
+  "name": "configuringsiebel-enriched",
+  "private": true,
+  "version": "0.3.0",
+  "description": "Siebel-shaped enriched package built on top of OracleSiebel/ConfiguringSiebel",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  },
+  "scripts": {
+    "scaffold:check": "node ./tools/scaffold-check.mjs",
+    "test": "node ./tools/run-tests.mjs",
+    "build:apps": "npm run build --workspace @configsiebel/workspace-ui && npm run build --workspace @configsiebel/admin-console",
+    "build:package": "node --import tsx ./tools/build-package.mjs",
+    "build": "npm run scaffold:check && npm run test && npm run build:apps && npm run build:package",
+    "package:final": "npm run build && node ./tools/create-release-zip.mjs"
+  }
+}

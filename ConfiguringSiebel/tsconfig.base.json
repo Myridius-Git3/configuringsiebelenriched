@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@domain/*": ["packages/domain/src/*"],
+      "@flows/*": ["packages/flows/src/*"],
+      "@ui-shell/*": ["packages/ui-shell/src/*"],
+      "@diagnostics/*": ["packages/diagnostics/src/*"]
+    }
+  }
+}

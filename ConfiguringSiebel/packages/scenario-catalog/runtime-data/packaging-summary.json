@@ -1,0 +1,10 @@
+{
+  "package": "ConfiguringSiebel-enriched-final",
+  "packagingModel": "SCM + Helm + paramconfig",
+  "emittedArtifacts": [
+    "generated/scm/dev/service-request-release.yaml",
+    "generated/scm/uat/service-request-release.yaml",
+    "generated/helm/dev/service-request-values.yaml",
+    "generated/helm/uat/service-request-values.yaml"
+  ]
+}

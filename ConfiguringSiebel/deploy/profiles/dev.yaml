@@ -1,0 +1,5 @@
+profile: dev
+environment: development
+customerTierDefaults:
+  standard: P3
+  strategic: P2

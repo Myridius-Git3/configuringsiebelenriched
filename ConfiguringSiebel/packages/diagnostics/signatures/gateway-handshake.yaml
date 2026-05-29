@@ -1,0 +1,7 @@
+id: gateway-tls-handshake
+symptom: Gateway TLS handshake failure during setup
+probable_cause: certificate mismatch or invalid gateway endpoint
+recommended_action:
+  - verify endpoint and port
+  - validate certificate trust material
+  - confirm persisted gateway settings

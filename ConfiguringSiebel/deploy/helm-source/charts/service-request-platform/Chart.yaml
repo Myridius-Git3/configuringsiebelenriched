@@ -1,0 +1,6 @@
+apiVersion: v2
+name: service-request-platform
+description: Scaffold chart for enriched Service Request platform packaging
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

@@ -1,0 +1,11 @@
+profile: base
+serviceRequest:
+  intake:
+    severityRequired: true
+    summaryRequired: true
+  routing:
+    defaultQueue: CSR_L1
+    escalationThresholdHours: 8
+  closure:
+    resolutionSummaryRequired: true
+    supervisorApprovalRequired: true

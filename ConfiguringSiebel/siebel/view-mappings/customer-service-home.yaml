@@ -1,0 +1,6 @@
+view_id: CustomerServiceHome
+screen: Customer Service
+applets:
+  - ServiceRequestWorkbench
+  - QueueDashboard
+  - DiagnosticsPanel

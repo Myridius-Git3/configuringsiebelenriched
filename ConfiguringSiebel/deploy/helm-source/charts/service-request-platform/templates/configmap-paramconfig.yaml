@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: service-request-paramconfig
+data:
+  service-request.yaml: |
+    profile: {{ .Values.profile | quote }}
+    serviceRequest:
+      enabled: {{ .Values.serviceRequest.enabled }}
