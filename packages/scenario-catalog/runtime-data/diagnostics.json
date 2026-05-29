@@ -1,0 +1,14 @@
+[
+  {
+    "id": "gateway-tls-handshake",
+    "symptom": "Gateway TLS handshake failure during environment setup",
+    "probableCause": "certificate or hostname mismatch",
+    "recommendedAction": "verify profile endpoints, certificates, and persisted gateway settings"
+  },
+  {
+    "id": "queue-routing-threshold",
+    "symptom": "Requests remain triaged beyond escalation threshold",
+    "probableCause": "default queue or routing override not set",
+    "recommendedAction": "check paramconfig routing.defaultQueue and escalationThresholdHours"
+  }
+]

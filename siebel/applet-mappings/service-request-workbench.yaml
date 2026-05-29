@@ -1,0 +1,4 @@
+applet_id: ServiceRequestWorkbench
+purpose: primary workbench for intake and triage
+presentation_model: ../presentation-models/service-request.pm.js
+physical_renderer: ../physical-renderers/service-request.pr.js

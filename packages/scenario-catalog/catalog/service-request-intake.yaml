@@ -1,0 +1,8 @@
+scenario_id: sr_intake_smoke
+name: Service Request Intake Smoke
+business_domain: service_request
+entry_point: workspace-ui:/service-requests
+expected_outcome:
+  - request is captured with severity and summary
+  - request enters submitted state
+  - request appears in queue dashboard

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.tmp/
+.npm/
+.github/
+ai-context/
+docs/
+deploy/generated/
+*.md

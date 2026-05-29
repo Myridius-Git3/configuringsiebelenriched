@@ -1,0 +1,7 @@
+{
+  "id": "service-request-workbench",
+  "description": "Scaffold manifest for Service Request workbench assets",
+  "presentationModel": "presentation-models/service-request.pm.js",
+  "physicalRenderer": "physical-renderers/service-request.pr.js",
+  "viewMapping": "../view-mappings/customer-service-home.yaml"
+}

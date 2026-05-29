@@ -1,0 +1,6 @@
+release_name: service-request-platform-dev
+profile: dev
+environment: development
+defaultQueue: CSR_L1
+supervisorApprovalRequired: true
+escalationThresholdHours: 8

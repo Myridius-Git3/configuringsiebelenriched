@@ -1,0 +1,6 @@
+profile: uat
+environment: user-acceptance
+customerTierDefaults:
+  standard: P3
+  strategic: P2
+approvalMode: strict

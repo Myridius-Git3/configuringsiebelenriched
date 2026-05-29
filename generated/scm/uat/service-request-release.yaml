@@ -1,0 +1,6 @@
+release_name: service-request-platform-uat
+profile: uat
+environment: user-acceptance
+defaultQueue: CSR_L1
+supervisorApprovalRequired: true
+escalationThresholdHours: 8

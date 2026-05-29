@@ -1,0 +1,7 @@
+release_name: service-request-platform-dev
+profile: dev
+modules:
+  - service-request-workbench
+  - queue-dashboard
+  - diagnostics-panel
+paramconfig_ref: ../../../paramconfig/base/service-request.yaml

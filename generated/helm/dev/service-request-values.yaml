@@ -1,0 +1,8 @@
+profile: dev
+serviceRequest:
+  enabled: true
+  queueDashboard: true
+  diagnosticsPanel: true
+  defaultQueue: CSR_L1
+  escalationThresholdHours: 8
+  supervisorApprovalRequired: true

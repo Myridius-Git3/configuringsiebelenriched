@@ -1,0 +1,29 @@
+[
+  {
+    "id": "SR-100245",
+    "customerName": "Acme Utilities",
+    "summary": "Outbound integration queue blocked after patching",
+    "status": "in_progress",
+    "priorityCode": "P1",
+    "ownerQueue": "CSR_PLATFORM",
+    "slaTargetAt": "2026-05-29T13:15:00Z"
+  },
+  {
+    "id": "SR-100246",
+    "customerName": "Northwind Services",
+    "summary": "Service agents cannot close requests without resolution code",
+    "status": "triaged",
+    "priorityCode": "P2",
+    "ownerQueue": "CSR_L2",
+    "slaTargetAt": "2026-05-30T02:35:00Z"
+  },
+  {
+    "id": "SR-100247",
+    "customerName": "Apex Health",
+    "summary": "Attachment export to desktop intermittently fails",
+    "status": "pending_customer",
+    "priorityCode": "P3",
+    "ownerQueue": "CSR_DESKTOP",
+    "slaTargetAt": "2026-05-31T11:00:00Z"
+  }
+]
